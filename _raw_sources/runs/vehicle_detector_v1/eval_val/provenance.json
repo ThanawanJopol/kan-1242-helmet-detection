@@ -1,0 +1,9 @@
+{
+  "model": "..\\_raw_sources\\runs\\vehicle_detector_v1\\best",
+  "model_sha256": "d5973e56d6f3264e65ed4b410fc07c21071a044b98ba513890950ab86e1f7fb9",
+  "annotations_sha256": "3ff0d3b1e94f0ba6f83cf8cd811f43288cfa80684c2ab89eec38b0b5ce456989",
+  "git_revision": "unknown",
+  "split": "val",
+  "threshold": 0.5,
+  "device": "NVIDIA GeForce RTX 5070 Ti"
+}

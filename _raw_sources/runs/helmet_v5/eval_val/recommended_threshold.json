@@ -1,0 +1,8 @@
+{
+  "threshold": 0.3,
+  "max_fpr": 0.05,
+  "met": true,
+  "fpr_any": 0.0040650406504065045,
+  "recall_any": 0.03862660944206009,
+  "chosen_on": "val"
+}

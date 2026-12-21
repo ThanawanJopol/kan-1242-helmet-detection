@@ -1,0 +1,14 @@
+torch
+torchvision
+transformers
+pycocotools
+numpy
+pillow
+opencv-python-headless
+matplotlib
+scipy
+# gesture keypoint extraction only (check weights licence first, see manual section 8):
+rtmlib
+onnxruntime
+# tests
+pytest

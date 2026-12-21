@@ -1,0 +1,22 @@
+{
+  "n_images_scanned": 897,
+  "n_images_no_xml": 0,
+  "n_images_no_vehicle_detected": 13,
+  "n_vehicle_detections_with_no_contained_head": 18576,
+  "n_vehicle_instances_labelled": 2494,
+  "median_vehicle_box_wh": [
+    22.79388427734375,
+    28.927398681640625
+  ],
+  "classify_at_threshold": {
+    "threshold": 0.85,
+    "recall": 0.4077669902912621,
+    "fpr_on_normal": 0.2793810121288164,
+    "tp": 42,
+    "fp": 668,
+    "fn": 61,
+    "tn": 1723,
+    "n_helmet": 2391,
+    "n_no_helmet": 103
+  }
+}

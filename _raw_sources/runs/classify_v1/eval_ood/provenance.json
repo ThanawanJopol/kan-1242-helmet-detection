@@ -1,0 +1,9 @@
+{
+  "model": "runs\\classify_v1\\best.pt",
+  "model_sha256": "d0d5db0c66a4ef046f12eacd9a756ddddc0a074b4f626818a21d6767b1f31f9b",
+  "git_revision": "no-git-repo",
+  "split": "ood",
+  "threshold": 0.725,
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "architecture": "resnet18 (ImageNet-pretrained) + binary head, crop-and-classify"
+}

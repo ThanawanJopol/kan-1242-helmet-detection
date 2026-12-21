@@ -1,0 +1,64 @@
+{
+  "map50": 0.31360411190162557,
+  "map50_95": 0.15723736790503787,
+  "threshold": 0.5,
+  "per_class": {
+    "helmet": {
+      "precision": 0.9180327868852459,
+      "recall": 0.1346153846153846,
+      "tp": 56,
+      "fp": 5,
+      "gt_boxes": 416,
+      "map50": 0.3271745271029826,
+      "map50_95": 0.1873162838831246
+    },
+    "head_no_helmet": {
+      "precision": 0.8695652173913043,
+      "recall": 0.035523978685612786,
+      "tp": 20,
+      "fp": 3,
+      "gt_boxes": 563,
+      "map50": 0.3000336967002686,
+      "map50_95": 0.12715845192695116
+    }
+  },
+  "confusion_matrix": [
+    [
+      56,
+      1,
+      4
+    ],
+    [
+      1,
+      20,
+      2
+    ],
+    [
+      359,
+      542,
+      0
+    ]
+  ],
+  "image_level": {
+    "normal_images": 170,
+    "threat_share": 0.05,
+    "note": "threat_share is an assumed scenario, not measured on any camera",
+    "head_no_helmet": {
+      "threat_images": 248,
+      "tpr": 0.08870967741935484,
+      "fpr_on_normal": 0.0,
+      "normal_images_alarmed": 0,
+      "precision_at_mix": 1.0
+    },
+    "any_alert": {
+      "threat_images": 248,
+      "tpr": 0.08870967741935484,
+      "fpr_on_normal": 0.0,
+      "normal_images_alarmed": 0,
+      "precision_at_mix": 1.0
+    }
+  },
+  "split": "val",
+  "images": 418,
+  "model": "..\\_raw_sources\\runs\\helmet_v7\\best"
+}

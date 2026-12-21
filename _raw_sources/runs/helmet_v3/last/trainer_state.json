@@ -1,0 +1,5 @@
+{
+  "global_epoch": 170,
+  "global_step": 4800,
+  "base_model": "..\\_raw_sources\\runs\\helmet_v2\\best"
+}

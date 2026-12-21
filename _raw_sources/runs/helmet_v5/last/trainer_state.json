@@ -1,0 +1,5 @@
+{
+  "global_epoch": 150,
+  "global_step": 22350,
+  "base_model": "ustc-community/dfine-nano-coco"
+}

@@ -1,0 +1,18 @@
+{
+  "epoch": 158,
+  "run_epoch": 68,
+  "train_loss": 12.602930641174316,
+  "lr": 4.926105391637682e-05,
+  "seconds": 41.03236651420593,
+  "augmentation": true,
+  "val_map50": 0.2321628567070263,
+  "val_map50_95": 0.11513909313939588,
+  "helmet_map50": 0.30588112858640876,
+  "helmet_map50_95": 0.17052266024883087,
+  "head_no_helmet_map50": 0.15844458482764387,
+  "head_no_helmet_map50_95": 0.0597555260299609,
+  "selection": "best val mAP50-95",
+  "base_model": "..\\_raw_sources\\runs\\helmet_v2\\best",
+  "git_revision": "unknown",
+  "model_sha256": "5ee9c92e6eb7826e1124518769aa768c90ecf2b2e659d54057a7efdda46fe3a3"
+}

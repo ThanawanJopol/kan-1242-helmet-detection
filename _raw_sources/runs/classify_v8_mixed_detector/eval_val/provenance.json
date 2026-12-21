@@ -1,0 +1,9 @@
+{
+  "model": "runs\\classify_v8_mixed_detector\\best.pt",
+  "model_sha256": "1cd4e3a345a0de955d0f70fb755a1f753f4081712063fe6ae22770535df88bcb",
+  "git_revision": "no-git-repo",
+  "split": "val",
+  "threshold": 0.95,
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "architecture": "resnet18 (ImageNet-pretrained) + binary head, crop-and-classify"
+}

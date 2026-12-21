@@ -1,0 +1,23 @@
+{
+  "classes": ["helmet", "head_no_helmet"],
+  "alert_classes": ["head_no_helmet"],
+  "aliases": {
+    "helmet": "helmet",
+    "with_helmet": "helmet",
+    "with helmet": "helmet",
+    "helmet_on": "helmet",
+    "full-faced": "helmet",
+    "full-face": "helmet",
+    "no_helmet": "head_no_helmet",
+    "without_helmet": "head_no_helmet",
+    "without helmet": "head_no_helmet",
+    "head_no_helmet": "head_no_helmet",
+    "no helmet": "head_no_helmet",
+    "no-helmet": "head_no_helmet",
+    "helmet_off": "head_no_helmet",
+    "half-faced": "head_no_helmet",
+    "half-face": "head_no_helmet",
+    "invalid": "head_no_helmet"
+  },
+  "ignore": ["motorcycle", "person", "rider", "license_plate", "plate", "car", "truck", "bus", "ambulance", "bike", "lisc", "noise", "number_plate_on", "number_plate_off"]
+}

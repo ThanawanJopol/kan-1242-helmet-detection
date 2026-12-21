@@ -1,0 +1,32 @@
+{
+  "data": "..\\_raw_sources\\dataset_v1",
+  "out": "..\\_raw_sources\\runs\\helmet_v4",
+  "base_model": "ustc-community/dfine-nano-coco",
+  "epochs": "60",
+  "batch": "16",
+  "workers": "0",
+  "lr": "0.0004",
+  "backbone_lr": "4e-05",
+  "weight_decay": "0.0001",
+  "warmup_steps": "500",
+  "no_aug_epochs": "3",
+  "eval_every": "4",
+  "seed": "2026",
+  "limit": "None",
+  "eval_test": "True",
+  "max_fpr": "0.05",
+  "allow_cpu": "False",
+  "classes": [
+    "helmet",
+    "head_no_helmet"
+  ],
+  "git_revision": "unknown",
+  "start_global_epoch": 1,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.7.1+cu128",
+  "annotations_sha256": {
+    "train": "f3488d972c0aca6507664cb5f0ea8f6ef1f476cab595eee2ea95ac93fb4e7c9c",
+    "val": "b75b981af1652036f75407c78e3c30caeb15b3428e433d37e8b63563efe9a639",
+    "test": "b5939082c7515a0537837368a5668e6abe0eb62d526c871cc6de1caa1b5b6af2"
+  }
+}

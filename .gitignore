@@ -1,0 +1,21 @@
+# Raw training/eval image datasets and third-party source dumps -- large,
+# reproducible from the build_*.py scripts + the original source archives.
+_raw_sources/*dataset*/
+_raw_sources/rf_*/
+_raw_sources/sources_ood.json.bak
+
+# Scratch build/debug logs from interactive sessions.
+_raw_sources/*.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS zip-extraction cruft
+__MACOSX/
+._*
+
+# Internal reference material not authored for this project.
+_tagid_doc.txt
+ERA ML Training Manual — Helmet, Weapon, Gesture.pdf

@@ -1,0 +1,4 @@
+class,gt_boxes,precision,recall,map50,map50_95,threshold
+helmet,280,0.8778,0.2821,0.4928,0.2573,0.325
+head_no_helmet,334,0.6119,0.1228,0.2421,0.1021,0.325
+all,614,,,0.3675,0.1797,0.325

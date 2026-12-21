@@ -1,0 +1,32 @@
+{
+  "data": "..\\_raw_sources\\dataset_v1",
+  "out": "..\\_raw_sources\\runs\\helmet_v3",
+  "base_model": "..\\_raw_sources\\runs\\helmet_v2\\best",
+  "epochs": "80",
+  "batch": "16",
+  "workers": "0",
+  "lr": "0.0002",
+  "backbone_lr": "2e-05",
+  "weight_decay": "0.0001",
+  "warmup_steps": "500",
+  "no_aug_epochs": "3",
+  "eval_every": "4",
+  "seed": "2026",
+  "limit": "None",
+  "eval_test": "True",
+  "max_fpr": "0.05",
+  "allow_cpu": "False",
+  "classes": [
+    "helmet",
+    "head_no_helmet"
+  ],
+  "git_revision": "unknown",
+  "start_global_epoch": 91,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.7.1+cu128",
+  "annotations_sha256": {
+    "train": "8ff0b7aff0dad2a3d99b417e4f93edb08d90a1f9696db8c02b3810d5f98e1472",
+    "val": "d9ae7297cec12694692596332464c99932cada938727ddc7014a5087796d4f70",
+    "test": "70d172a245a499f8df5518ffca2d2df7694ef7c4062dd48f840e6e9403056458"
+  }
+}

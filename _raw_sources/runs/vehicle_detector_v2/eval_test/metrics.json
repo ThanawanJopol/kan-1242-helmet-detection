@@ -1,0 +1,48 @@
+{
+  "map50": 0.6577491610519293,
+  "map50_95": 0.4912881984848269,
+  "threshold": 0.05,
+  "per_class": {
+    "vehicle": {
+      "precision": 0.9639506172839506,
+      "recall": 0.47210577233150597,
+      "tp": 5856,
+      "fp": 219,
+      "gt_boxes": 12404,
+      "map50": 0.6577491610519293,
+      "map50_95": 0.4912881984848269
+    }
+  },
+  "confusion_matrix": [
+    [
+      5856,
+      219
+    ],
+    [
+      6548,
+      0
+    ]
+  ],
+  "image_level": {
+    "normal_images": 0,
+    "threat_share": 0.05,
+    "note": "threat_share is an assumed scenario, not measured on any camera",
+    "vehicle": {
+      "threat_images": 2595,
+      "tpr": 0.8531791907514451,
+      "fpr_on_normal": 0.0,
+      "normal_images_alarmed": 0,
+      "precision_at_mix": null
+    },
+    "any_alert": {
+      "threat_images": 2595,
+      "tpr": 0.8531791907514451,
+      "fpr_on_normal": 0.0,
+      "normal_images_alarmed": 0,
+      "precision_at_mix": null
+    }
+  },
+  "split": "test",
+  "images": 2595,
+  "model": "..\\_raw_sources\\runs\\vehicle_detector_v2\\best"
+}

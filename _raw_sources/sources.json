@@ -1,0 +1,30 @@
+[
+  {
+    "name": "rf_motorcycle_helmet_v2",
+    "path": "C:/Users/Apo/Desktop/KAN_work/kan1242/_raw_sources/rf_motorcycle_helmet_v2",
+    "format": "voc",
+    "license": "CC BY 4.0 - Roboflow Universe, Data Science 173, 'Motorcycle Helmet Detection', https://universe.roboflow.com/data-science-173-msp9r/motorcycle-helmet-detection, dataset version 2",
+    "group_regex": "^(.*mp4)-\\d+_jpg\\.rf\\.[0-9a-f]+$"
+  },
+  {
+    "name": "rf_bike_helmet_cvenvision_v1",
+    "path": "C:/Users/Apo/Desktop/KAN_work/kan1242/_raw_sources/rf_bike_helmet_cvenvision_v1",
+    "format": "voc",
+    "license": "Public Domain - Roboflow Universe, CVEnvision (curated/annotated by Syed Salman Reza), 'Bike Helmet Detection', https://universe.roboflow.com/cvenvision/bike-helmet-detection-2vdjo-nx71h, dataset version 1",
+    "group_regex": "^(.*)\\.rf\\.[0-9a-f]+$"
+  },
+  {
+    "name": "rf_vehicles_openimages_v1_negatives",
+    "path": "C:/Users/Apo/Desktop/KAN_work/kan1242/_raw_sources/rf_vehicles_openimages_v1",
+    "format": "voc",
+    "license": "CC BY 4.0 - Roboflow Universe, Jacob Solawetz / Roboflow, 'Vehicles-OpenImages' (derived from Open Images), https://universe.roboflow.com/roboflow-gw7yv/vehicles-openimages, dataset version 1. Used as hard negatives only: filtered to images with no Motorcycle box.",
+    "group_regex": "^(.*)\\.rf\\.[0-9a-f]+$"
+  },
+  {
+    "name": "rf_helmet4_v9",
+    "path": "C:/Users/Apo/Desktop/KAN_work/kan1242/_raw_sources/rf_helmet4_v9",
+    "format": "voc",
+    "license": "CC BY 4.0 - Roboflow Universe, 'Helmet Detection' workspace, project 'Helmet4', https://universe.roboflow.com/helmet-detection-xy5ky/helmet-htftb, dataset version 9. Matches the ticket's 'Helmets4' candidate.",
+    "group_regex": "^(.*)\\.rf\\.[0-9a-f]+$"
+  }
+]

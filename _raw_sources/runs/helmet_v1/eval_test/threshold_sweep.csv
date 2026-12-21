@@ -1,0 +1,15 @@
+threshold,group,precision,recall,image_tpr,image_fpr_normal,precision_at_5pct_mix_ASSUMED
+0.2,head_no_helmet,0.4667,0.1135,0.3034,0.0347,0.3150
+0.2,any_alert,nan,nan,0.3034,0.0347,0.3150
+0.3,head_no_helmet,0.6250,0.0270,0.0787,0.0069,0.3735
+0.3,any_alert,nan,nan,0.0787,0.0069,0.3735
+0.4,head_no_helmet,0.6667,0.0108,0.0337,0.0000,1.0000
+0.4,any_alert,nan,nan,0.0337,0.0000,1.0000
+0.5,head_no_helmet,0.0000,0.0000,0.0000,0.0000,0.0000
+0.5,any_alert,nan,nan,0.0000,0.0000,0.0000
+0.6,head_no_helmet,0.0000,0.0000,0.0000,0.0000,0.0000
+0.6,any_alert,nan,nan,0.0000,0.0000,0.0000
+0.7,head_no_helmet,0.0000,0.0000,0.0000,0.0000,0.0000
+0.7,any_alert,nan,nan,0.0000,0.0000,0.0000
+0.8,head_no_helmet,0.0000,0.0000,0.0000,0.0000,0.0000
+0.8,any_alert,nan,nan,0.0000,0.0000,0.0000

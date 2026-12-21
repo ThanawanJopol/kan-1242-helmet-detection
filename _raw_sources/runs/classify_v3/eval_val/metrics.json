@@ -1,0 +1,10 @@
+{
+  "split": "val",
+  "n_images": 3377,
+  "threshold": 0.875,
+  "precision": 0.8542963885429639,
+  "recall": 0.7123572170301142,
+  "fpr_on_normal": 0.048467274233637114,
+  "n_helmet": 2414,
+  "n_no_helmet": 963
+}

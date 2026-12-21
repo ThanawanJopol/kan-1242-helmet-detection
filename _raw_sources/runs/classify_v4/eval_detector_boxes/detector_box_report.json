@@ -1,0 +1,37 @@
+{
+  "detector": "ustc-community/dfine-nano-coco (zero-shot, class 'motorbike', score_floor=0.20, match_iou=0.30)",
+  "classifier": "runs\\classify_v4\\best.pt",
+  "threshold": 0.85,
+  "results": {
+    "test": {
+      "instances_total": 3522,
+      "detector_matched": 3249,
+      "detector_missed": 273,
+      "detection_coverage": 0.9224872231686542,
+      "classify_on_detected_boxes": {
+        "threshold": 0.85,
+        "recall": 0.3415783274440518,
+        "fpr_on_normal": 0.17125,
+        "tp": 290,
+        "fp": 411,
+        "fn": 559,
+        "tn": 1989
+      }
+    },
+    "ood": {
+      "instances_total": 3626,
+      "detector_matched": 2920,
+      "detector_missed": 706,
+      "detection_coverage": 0.8052950910093767,
+      "classify_on_detected_boxes": {
+        "threshold": 0.85,
+        "recall": 0.2957600827300931,
+        "fpr_on_normal": 0.19776876267748478,
+        "tp": 572,
+        "fp": 195,
+        "fn": 1362,
+        "tn": 791
+      }
+    }
+  }
+}

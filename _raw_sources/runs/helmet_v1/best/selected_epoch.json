@@ -1,0 +1,18 @@
+{
+  "epoch": 34,
+  "run_epoch": 34,
+  "train_loss": 13.58420917722914,
+  "lr": 9.87684075837113e-05,
+  "seconds": 40.92701554298401,
+  "augmentation": true,
+  "val_map50": 0.29007414810498194,
+  "val_map50_95": 0.15299378704979005,
+  "helmet_map50": 0.4055644946745382,
+  "helmet_map50_95": 0.22732416622195073,
+  "head_no_helmet_map50": 0.17458380153542566,
+  "head_no_helmet_map50_95": 0.07866340787762939,
+  "selection": "best val mAP50-95",
+  "base_model": "ustc-community/dfine-nano-coco",
+  "git_revision": "unknown",
+  "model_sha256": "f9f2c9b07e08e426626fe755401e6768e15616f90ec3cab49370fd0ee7d00697"
+}

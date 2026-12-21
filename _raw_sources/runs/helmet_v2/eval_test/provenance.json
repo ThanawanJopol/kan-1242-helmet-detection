@@ -1,0 +1,9 @@
+{
+  "model": "..\\_raw_sources\\runs\\helmet_v2\\best",
+  "model_sha256": "a11905f7011b871f79019946f9ff47e43d685853474922316f2822c00fe35647",
+  "annotations_sha256": "18bfd882244c5f07d6f5ed2be11fa384df7a1b8dda479dd1c0134aeb954fcafd",
+  "git_revision": "unknown",
+  "split": "test",
+  "threshold": 0.2,
+  "device": "NVIDIA GeForce RTX 5070 Ti"
+}

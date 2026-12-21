@@ -1,0 +1,9 @@
+{
+  "model": "runs\\classify_v13_jitter_finetuned_detector_cap04\\best.pt",
+  "model_sha256": "fde770163ca6fa50caed6bd6fe5de18c8d610cdd9b8b8fbea8504f915536a1fd",
+  "git_revision": "no-git-repo",
+  "split": "val",
+  "threshold": 0.9,
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "architecture": "resnet18 (ImageNet-pretrained) + binary head, crop-and-classify, box-jitter augmented"
+}

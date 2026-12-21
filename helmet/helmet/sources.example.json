@@ -1,0 +1,16 @@
+[
+  {
+    "name": "cctv_checkpoint_2026_11",
+    "path": "/data/helmet/cctv_checkpoint_2026_11",
+    "format": "voc",
+    "license": "internal, PDPA basis recorded in JIRA",
+    "group_regex": "cam_?(\\d+)_(\\d{12,14})"
+  },
+  {
+    "name": "cctv_negatives_2026_11",
+    "path": "/data/helmet/cctv_negatives_2026_11",
+    "format": "voc",
+    "license": "internal, PDPA basis recorded in JIRA",
+    "group_regex": "cam_?(\\d+)_(\\d{12,14})"
+  }
+]

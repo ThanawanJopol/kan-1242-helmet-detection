@@ -1,0 +1,9 @@
+{
+  "model": "runs\\classify_v9_jitter\\best.pt",
+  "model_sha256": "eec85cd442999b5707957da6a88a09ad0169b9295fc3b4e479bd21fb76b28b68",
+  "git_revision": "no-git-repo",
+  "split": "test",
+  "threshold": 0.7,
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "architecture": "resnet18 (ImageNet-pretrained) + binary head, crop-and-classify, box-jitter augmented"
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "name": "rf_helmet4_v9",
+    "path": "C:/Users/Apo/Desktop/KAN_work/kan1242/_raw_sources/rf_helmet4_v9",
+    "format": "voc",
+    "license": "CC BY 4.0 - Roboflow Universe, 'Helmet Detection' workspace, project 'Helmet4', https://universe.roboflow.com/helmet-detection-xy5ky/helmet-htftb, dataset version 9. Matches the ticket's 'Helmets4' candidate. Held out ENTIRELY as a dedicated out-of-distribution test set, never used in training, per the training manual's explicit requirement.",
+    "group_regex": "^(.*)\\.rf\\.[0-9a-f]+$"
+  }
+]
