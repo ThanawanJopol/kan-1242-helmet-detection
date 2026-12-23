@@ -1,0 +1,13 @@
+{
+  "model": "runs\\classify_v12_seed99\\best.pt",
+  "model_sha256": "1306b5aaf32ef3289b93c8021af6558d02c69a0c0314781a1049c3445e4d0b0a",
+  "git_revision": "bc22c0a74c56736dd957fb1f52a80b7eb6ec189c",
+  "split": "test",
+  "threshold": 0.875,
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "seed": 99,
+  "data": "classify_dataset_mixed_finetuned_detector",
+  "epochs": 25,
+  "max_fpr": 0.05,
+  "architecture": "resnet18 (ImageNet-pretrained) + binary head, crop-and-classify, box-jitter augmented"
+}

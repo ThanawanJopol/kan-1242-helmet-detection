@@ -293,7 +293,40 @@ fig.suptitle("Section 6g: fine-tuning the detector closes most of the gap", font
 fig.tight_layout()
 chart11 = save(fig, "chart11_finetuned_detector_breakthrough.png")
 
-print("Charts written:", chart1, chart2, chart3, chart4, chart5, chart6, chart7, chart8, chart9, chart10, chart11, sep="\n  ")
+# --- Chart 12: section 6h - seed stability + ensemble ----------------------
+r12labels = ["R12\n(original)", "seed=7", "seed=99", "3-seed\nensemble"]
+r12_test_recall = [72.2, 72.7, 71.5, 72.9]
+r12_ood_recall = [71.6, 72.3, 69.5, 72.5]
+r12_test_fpr = [5.3, 5.68, 4.98, 4.76]
+r12_ood_fpr = [6.1, 8.95, 7.13, 7.13]
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4.3))
+x = range(len(r12labels))
+w = 0.35
+bars_t = ax1.bar([i - w / 2 for i in x], r12_test_recall, width=w, label="test recall", color=COLOR_NEUTRAL)
+bars_o = ax1.bar([i + w / 2 for i in x], r12_ood_recall, width=w, label="OOD recall", color=COLOR_ACCENT)
+ax1.axhline(70, color="gray", linestyle="--", linewidth=1, label="Level 1 target (70%)")
+ax1.set_xticks(list(x)); ax1.set_xticklabels(r12labels, fontsize=7)
+ax1.set_ylabel("recall %"); ax1.set_title("Recall: stable across seeds and ensemble")
+ax1.legend(fontsize=7)
+for b, v in zip(bars_t, r12_test_recall):
+    ax1.annotate(f"{v}", (b.get_x() + b.get_width() / 2, v), ha="center", va="bottom", fontsize=7)
+for b, v in zip(bars_o, r12_ood_recall):
+    ax1.annotate(f"{v}", (b.get_x() + b.get_width() / 2, v), ha="center", va="bottom", fontsize=7)
+bars_tf = ax2.bar([i - w / 2 for i in x], r12_test_fpr, width=w, label="test FPR", color=COLOR_NEUTRAL)
+bars_of = ax2.bar([i + w / 2 for i in x], r12_ood_fpr, width=w, label="OOD FPR", color=COLOR_ACCENT)
+ax2.axhline(5, color="black", linestyle=":", linewidth=1, label="FPR cap (5%)")
+ax2.set_xticks(list(x)); ax2.set_xticklabels(r12labels, fontsize=7)
+ax2.set_ylabel("FPR %"); ax2.set_title("FPR: ensemble fixes test noise, not OOD's real gap")
+ax2.legend(fontsize=7)
+for b, v in zip(bars_tf, r12_test_fpr):
+    ax2.annotate(f"{v}", (b.get_x() + b.get_width() / 2, v), ha="center", va="bottom", fontsize=7)
+for b, v in zip(bars_of, r12_ood_fpr):
+    ax2.annotate(f"{v}", (b.get_x() + b.get_width() / 2, v), ha="center", va="bottom", fontsize=7)
+fig.suptitle("Section 6h: round 12 seed stability and 3-seed ensemble", fontweight="bold", fontsize=11)
+fig.tight_layout()
+chart12 = save(fig, "chart12_seed_stability_ensemble.png")
+
+print("Charts written:", chart1, chart2, chart3, chart4, chart5, chart6, chart7, chart8, chart9, chart10, chart11, chart12, sep="\n  ")
 
 # --- Build styled HTML from the markdown report -----------------------------
 MD_PATH = os.path.join(BASE, "KAN-1242_Report.md")
@@ -342,6 +375,8 @@ insertions = [
      "Figure 9. Rounds 8-10: real progress on recall and FPR, but none reaches Level 1."),
     (r"Rounds 11-14: fine-tuning the detector closes most of the gap", "chart11_finetuned_detector_breakthrough.png",
      "Figure 10. Round 12: both splits clear 70% recall for the first time under real detector-box conditions."),
+    (r"Round 15 attempt .full-data detector fine-tune, abandoned. and the round-12 stability check", "chart12_seed_stability_ensemble.png",
+     "Figure 11. Round 12 stability check: test's FPR miss is noise (ensembling fixes it); OOD's is not."),
 ]
 for marker, img, caption in insertions:
     body_html, ok = insert_after(body_html, marker, img, caption)

@@ -20,13 +20,22 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import random
 from pathlib import Path
 
+import numpy as np
 import torch
 import torch.nn as nn
 from PIL import Image
 from torch.utils.data import Dataset, DataLoader
 from torchvision import models, transforms
+
+
+def seed_everything(seed: int) -> None:
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    torch.cuda.manual_seed_all(seed)
 
 DATA = Path(r"C:\Users\Apo\Desktop\KAN_work\kan1242\_raw_sources\classify_dataset_mixed")
 SWEEP = tuple(round(0.05 + 0.025 * i, 4) for i in range(37))
@@ -159,7 +168,8 @@ def write_provenance(out: Path, args, split: str, thr: float):
     device = torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu"
     with (out / "provenance.json").open("w") as f:
         json.dump({"model": str(model_path), "model_sha256": sha, "git_revision": rev,
-                   "split": split, "threshold": thr, "device": device,
+                   "split": split, "threshold": thr, "device": device, "seed": args.seed,
+                   "data": str(args.data), "epochs": args.epochs, "max_fpr": args.max_fpr,
                    "architecture": "resnet18 (ImageNet-pretrained) + binary head, crop-and-classify, box-jitter augmented"}, f, indent=2)
 
 
@@ -172,12 +182,17 @@ def main():
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--workers", type=int, default=0)
     ap.add_argument("--data", type=Path, default=DATA)
+    ap.add_argument("--seed", type=int, default=1242,
+                    help="seeds torch/numpy/random for weight init, data shuffling "
+                         "and augmentation draws, so seed-stability reruns are reproducible")
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
+    seed_everything(args.seed)
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     print("device:", device)
     print("data dir:", args.data)
+    print("seed:", args.seed)
 
     train_ds = CropDataset("train", train_tf, args.data)
     val_ds = CropDataset("val", eval_tf, args.data)
